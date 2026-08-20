@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Poppins:wght@400;600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A curious developer's portfolio and experiments.">
+    <title>Fatimah Shaffa |  Portfolio</title>
+    <style>
+        :root {
+            --ink: #5c4b51;
+            --muted: #a39398;
+            --paper: #fffafb;
+            --soft: #fce6ec;
+            --line: #f8c8d5;
+            --coral: #ff8fab;
+            --coral-dark: #fb6f92;
+            --mint: #caffbf;
+            --yellow: #fdffb6;
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            color: var(--ink);
+            background: var(--paper);
+            font-family: 'Quicksand', sans-serif;
+            line-height: 1.6;
+        }
+        a { color: var(--coral-dark); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .container { width: 90%; max-width: 1080px; margin: 0 auto; }
+        header { padding: 24px 0; border-bottom: 1px solid var(--line); }
+        nav { text-align: right; }
+        .brand {
+            float: left;
+            color: var(--ink);
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        nav a { margin-left: 24px; color: var(--muted); font-size: 14px; font-weight: bold; }
+        .clear { clear: both; }
+        section { padding: 88px 0; }
+        .soft-section { background: var(--soft); }
+        .eyebrow {
+            margin: 0 0 12px;
+            color: var(--coral-dark);
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        h1, h2, h3, p { margin-top: 0; }
+        h1 { max-width: 620px; margin-bottom: 18px; font-size: 58px; line-height: 1.05; }
+        h2 { margin-bottom: 12px; font-size: 36px; line-height: 1.15; }
+        h3 { margin-bottom: 8px; font-size: 20px; }
+        .hero { padding: 96px 0; background: #eaf3ee; }
+        .hero-image {
+            float: left;
+            width: 180px;
+            height: 180px;
+            margin: 4px 52px 20px 0;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 8px 24px rgba(31, 41, 51, 0.12);
+        }
+        .hero-copy { overflow: hidden; }
+        .role { margin-bottom: 18px; color: var(--coral-dark); font-size: 18px; font-weight: bold; }
+        .intro { max-width: 610px; color: var(--muted); font-size: 17px; }
+        .buttons { margin-top: 26px; }
+        .button {
+            display: inline-block;
+            margin: 0 12px 10px 0;
+            padding: 11px 20px;
+            border: 1px solid var(--coral);
+            border-radius: 24px;
+            background: var(--coral);
+            color: white;
+            font-weight: bold;
+        }
+        .button.secondary { background: transparent; color: var(--coral-dark); }
+        .section-intro { max-width: 590px; margin-bottom: 32px; color: var(--muted); }
+        .skill-group {
+            display: inline-block;
+            vertical-align: top;
+            width: 48%;
+            margin: 0 1% 24px 0;
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: white;
+        }
+        .skill-group:last-child { margin-right: 0; }
+        .badge {
+            display: inline-block;
+            margin: 5px 4px 0 0;
+            padding: 6px 11px;
+            border-radius: 18px;
+            background: var(--mint);
+            color: #285b4d;
+            font-size: 14px;
+        }
+        .skill-group:last-child .badge { background: var(--yellow); color: #705a13; }
+        .learning-item {
+            display: inline-block;
+            vertical-align: top;
+            width: 48%;
+            min-height: 130px;
+            margin: 0 1% 20px 0;
+            padding: 22px;
+            border-left: 4px solid var(--coral);
+            background: white;
+        }
+        .learning-item:nth-child(even) { margin-right: 0; border-color: #77a899; }
+        .learning-item p { margin-bottom: 0; color: var(--muted); }
+        .project-card {
+            display: inline-block;
+            vertical-align: top;
+            width: 31.5%;
+            min-height: 405px;
+            margin: 0 2% 28px 0;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            overflow: hidden;
+            background: white;
+        }
+        .project-card:nth-child(3n) { margin-right: 0; }
+        .project-thumbnail { display: block; width: 100%; height: 165px; object-fit: cover; }
+        .project-content { padding: 20px; }
+        .project-content p { min-height: 78px; color: var(--muted); }
+        .project-links a { margin-right: 14px; font-size: 14px; font-weight: bold; }
+        .article-box { padding: 24px; border-top: 3px solid var(--coral); background: #fff8e3; }
+        .article-box p { margin-bottom: 8px; color: var(--muted); }
+        .contact { text-align: center; }
+        .contact-info { margin: 28px auto 0; color: var(--muted); }
+        .social-links a {
+            display: inline-block;
+            margin: 8px 5px;
+            padding: 8px 14px;
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            background: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        footer { padding: 26px 0; color: var(--muted); font-size: 13px; text-align: center; }
+        @media (max-width: 700px) {
+            nav { margin-top: 12px; text-align: left; }
+            nav a { margin: 0 18px 0 0; }
+            h1 { font-size: 42px; }
+            section, .hero { padding: 64px 0; }
+            .hero-image { float: none; margin: 0 0 28px; }
+            .skill-group, .learning-item, .project-card { display: block; width: 100%; margin-right: 0; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <img class="hero-image" src="foto.heic" alt="Asha's profile picture">
+                <div class="hero-copy">
+                    <h1>Hi, I'm Asha</h1>
+                    <p class="role">Information Systems Student & Creative Developer</p>
+                    <p class="intro">I turn creative ideas into clean and useful digital experiences. I enjoy designing UI/UX layouts, exploring databases, and building interfaces that feel friendly and calm to use.</p>
+                    <div class="buttons">
+                        <a class="button" href="#projects">View Projects</a>
+                        <a class="button secondary" href="#contact">Contact Me</a>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skill-group">
+                    <h3>Technical</h3>
+                    <span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">PHP</span><span class="badge">Python</span><span class="badge">Git</span><span class="badge">Figma</span><span class="badge">Alice</span><span class="badge">MySQL</span><span class="badge">GreenFoot</span>
+                </div>
+                <div class="skill-group">
+                    <h3>Soft Skills</h3>
+                    <span class="badge">Project Planning</span><span class="badge">Problem Solving</span><span class="badge">Teamwork</span><span class="badge">Adaptability</span><span class="badge">Analytical Thinking</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="soft-section">
+            <div class="container">
+                <h2>Experience</h2>
+                
+                <!-- Experience Card -->
+                <div class="experience-item" style="background: var(--paper); padding: 24px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="margin-bottom: 4px; color: var(--coral-dark);">Staff Ahli Divisi Kominfo</h3>
+                    <p style="margin-top: 0; font-weight: 600; color: var(--muted);">HIMA ILKOM UNNES | 2025</p>
+                    
+                    <p style="margin-bottom: 12px;">Managed visual communication, digital asset creation, and layout design for key departmental programs. Highlighted projects include:</p>
+                    
+                    <ul style="line-height: 1.8;">
+                        <strong>Event Publication & Education</strong> 
+                        <p>Designed engaging promotional assets and visual materials for IT Workshops and the 'Ilkom Mengajar' community outreach program.</p>
+                        <strong>Sponsorship & Pitch Deck Design</strong>
+                        <p>Created structured, professional proposal interfaces to support funding efforts for the new student orientation (Ospek).</p>
+                        <strong>Data & Report Layouting</strong>
+                        <p>Managed the extensive visual structuring and document layout for the organization's final accountability report (LPJU), ensuring data clarity and neatness.</p>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <p class="section-intro">A few exercises and experiments i made.</p>
+                <div class="project-card">
+                    <img class="project-thumbnail" src="ebis.png" alt="SEBLAK">
+                    <div class="project-content">
+                        <h3>Seblak Khas Bandung E-Commerce</h3>
+                        <p>An interactive product showcase and e-commerce landing page built for a self-heating instant seblak brand. Features dynamic topping selections and was successfully deployed live using Vercel.</p>
+                        <div class="project-links">
+                            <a href="https://seblak-khas-bandung.vercel.app">View Live</a>
+                            <a href="https://github.com/tiymtam/Seblak-Khas-Bandung">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img class="project-thumbnail" src="spk.png" alt="SPK Kredit Mikro Dashboard">
+                    <div class="project-content">
+                        <h3>SPK Kredit Mikro (Decision Support System)</h3>
+                        <p>An analytical dashboard platform designed to determine micro-credit eligibility. Implements a quantitative scoring model using Analytic Hierarchy Process (AHP) and Simple Additive Weighting (SAW) algorithms.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/tiymtam/SPK-Kredit-Mikro">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img class="project-thumbnail" src="sim.png" alt="DRM">
+                    <div class="project-content">
+                        <h3>Dough Re Mi Dessert Web Concept</h3>
+                        <p>A sweet and playful landing page for a music-themed dessert business. The main highlight of the interface is an interactive section designed specifically for users to customize and order their own personalized cookies.</p>
+                        </div>
+                    </div>
+                <div class="project-card">
+                    <img class="project-thumbnail" src="datmin.png" alt="KMEANS">
+                    <div class="project-content">
+                        <h3>K-Means Rescue Mapper</h3>
+                        <p>A data mining dashboard that utilizes the K-Means clustering algorithm to map and analyze the intensity of regional incidents across various districts.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/tiymtam/K-Means-Rescue-Mapper">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img class="project-thumbnail" src="rpl.png" alt="Washly">
+                    <div class="project-content">
+                        <h3>Washly</h3>
+                        <p>A comprehensive laundry management web application with a clean, user-friendly interface. It features integrated systems and dashboards for three distinct user roles: customers, admins, and couriers, streamlining the entire order and delivery process.</p>
+                        <div class="project-links">
+                            <a href="https://washly.lovestoblog.com">View Live</a>
+                            <a href="https://github.com/yuzhuruuu/Washly">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img class="project-thumbnail" src="ansi.png" alt="UNICE">
+                    <div class="project-content">
+                        <h3>Universitas NICE Authentication Portal</h3>
+                        <p>A minimalist and calming login interface designed for a university admissions and student registration portal (SPMB). It focuses on clear typography and an accessible user experience to guide prospective students.</p>
+                        <div class="project-links">
+                            <a href="https://www.figma.com/site/SHaL3I3q2fRVmcSsUAmmfu/Aplikasi-Penerimaan-Calom-Mahasiswa-?desktop-link-click-timestamp=1787237778420&desktop-ul-exp-bucket=po">Figma</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="soft-section contact" id="contact">
+            <div class="container">
+                <h2>Let's Connect!</h2>
+                <p></p>
+                <p></p>
+                <div class="contact-info"><p><strong>Email:</strong> <a href="mailto:alex.morgan@email.com">shaffaftm@gmail.com</a></p>
+                    <div class="social-links" aria-label="Social media links">
+                        <a href="https://www.linkedin.com/in/fatimah-shaffa-bb1229322/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://github.com/tiymtam" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://www.instagram.com/shaffaaft" target="_blank" rel="noopener">Instagram</a>
+                        <p></p>
+                        <p>Semarang, Indonesia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
